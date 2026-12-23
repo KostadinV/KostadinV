@@ -1,6 +1,6 @@
 # Hey There! 👋
 
-I'm **Kostadin** — a numerical mathematics PhD student and part-time assistant lecturer in Plovdiv University. I tech numerical methods with **Wolfram Mathematica**.
+I'm **Kostadin** — a numerical mathematics PhD student and part-time assistant lecturer at Plovdiv University. I teach Numerical Methods with **Wolfram Mathematica**.
 
 ## Tech Stack
 *Click any icon to view a repository using it.*
