@@ -13,8 +13,9 @@ I'm **Kostadin** — a Numerical Mathematics PhD student and part-time assistant
 <a href="https://github.com/KostadinV?tab=repositories"><img src="https://skillicons.dev/icons?i=git" height="42" alt="Git" title="Git" /></a>
 </p>
 
-**Scientific Computing:** [Wolfram Mathematica](https://github.com/YOUR_USERNAME/your-mathematica-repo)
-
 ## Connect
 
 [LinkedIn](https://linkedin.com/in/your-handle) · [Email](mailto:you@example.com) · [Portfolio / Website](https://your-site.com)
+
+<!-- Optional: keep to one card maximum and verify rendering -->
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KostadinV&show_icons=true&theme=transparent)
