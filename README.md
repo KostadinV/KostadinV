@@ -6,7 +6,7 @@
   <a href="https://github.com/YOUR_USERNAME/your-dart-repo"><img src="https://skillicons.dev/icons?i=dart" height="42" alt="Dart" title="Dart" /></a>
   <a href="https://github.com/YOUR_USERNAME/your-python-repo"><img src="https://skillicons.dev/icons?i=py" height="42" alt="Python" title="Python" /></a>
   <a href="https://github.com/YOUR_USERNAME/your-fastapi-repo"><img src="https://skillicons.dev/icons?i=fastapi" height="42" alt="FastAPI" title="FastAPI" /></a>
-  <a href="https://github.com/YOUR_USERNAME"><img src="https://skillicons.dev/icons?i=git" height="42" alt="Git" title="Git" /></a>
+<a href="https://github.com/KostadinV?tab=repositories"><img src="https://skillicons.dev/icons?i=git" height="42" alt="Git" title="Git" /></a>
 </p>
 
 **Scientific Computing:** [Wolfram Mathematica](https://github.com/YOUR_USERNAME/your-mathematica-repo)
