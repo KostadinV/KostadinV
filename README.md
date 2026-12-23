@@ -1,3 +1,8 @@
+Hi, I'm **Kostadin** — a numerical mathematics PhD researcher and software developer building cross-platform apps with **Flutter/Dart**, backend APIs with **Python/FastAPI**, and numerical simulations in **Wolfram Mathematica**.
+
+- Currently building backend services in Python/FastAPI and local-first mobile apps
+- Focused on clean architecture, automated testing, and reproducible scientific/software tooling
+
 ## Tech Stack
 *Click any icon to view a repository using it.*
 
