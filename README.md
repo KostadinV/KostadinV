@@ -1,6 +1,6 @@
 # Hey There! 👋
 
-Hi, I'm **Kostadin** — a numerical mathematics PhD researcher and software developer building cross-platform apps with **Flutter/Dart**, backend APIs with **Python/FastAPI**, and numerical simulations in **Wolfram Mathematica**.
+I'm **Kostadin** — a numerical mathematics PhD student and part-time assistant lecturer in Plovdiv University. I tech numerical methods with **Wolfram Mathematica**.
 
 ## Tech Stack
 *Click any icon to view a repository using it.*
