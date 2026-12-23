@@ -17,5 +17,22 @@ I'm **Kostadin** — a Numerical Mathematics PhD student and part-time assistant
 
 [LinkedIn](https://linkedin.com/in/your-handle) · [Email](mailto:you@example.com) · [Portfolio / Website](https://your-site.com)
 
-<!-- Optional: keep to one card maximum and verify rendering -->
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KostadinV&show_icons=true&theme=transparent)
+## Stats Preview (Keep 1–2 and delete the rest)
+
+### 1. Overall Profile Stats (`github-readme-stats`)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KostadinV&show_icons=true&theme=transparent&hide_border=true)
+
+---
+
+### 2. Top Languages (`github-readme-stats`)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KostadinV&layout=compact&theme=transparent&hide_border=true)
+
+---
+
+### 3. Contribution Streak (`github-readme-streak-stats`)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=KostadinV&theme=transparent&hide_border=true)](https://git.io/streak-stats)
+
+---
+
+### 4. 31-Day Activity Graph (`github-readme-activity-graph`)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=KostadinV&theme=minimal&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
